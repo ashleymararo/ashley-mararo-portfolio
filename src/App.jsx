@@ -155,7 +155,7 @@ export default function App() {
         <div className="footer-links">
           <a href="ashleymararo222@gmail.com">Email Me</a>
           <a
-            href="https://www.linkedin.com/in/ashley-mararo-2113b02b3?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+            href="https://www.linkedin.com/in/ashley-mararo"
             target="_blank"
             rel="noreferrer"
           >
